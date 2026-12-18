@@ -9,6 +9,8 @@ spec:
     repoURL: https://github.com/ELiHong/chapter7-gitops.git
     targetRevision: main
     path: workloads/app-a
+  annotations:
+    argocd.argoproj.io/sync-wave: "0"
   destination:
     server: https://kubernetes.default.svc
     namespace: chapter7
